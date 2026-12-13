@@ -1,0 +1,20 @@
+print("STUDENT MARKS CALCULATOR")
+name=input("enter student name:")
+subject1=int(input("enter maths marks:"))
+subject2=int(input("enter science marks:"))
+subject3=int(input("enter english marks:"))
+total=subject1+subject2+subject3
+average=total/3
+highest=max(subject1,subject2+subject3)
+print("\n----STUDENT RESULT----")
+print("student name:",name)
+print("maths:",subject1)
+print("science:",subject2)
+print("english:",subject3)
+print("total marks:",total)
+print("average marks:",average)
+print("highest marks:",highest)
+if subject2>=35 and subject2>=35 and subject3>=35:
+    print("result:pass")
+else:
+    print("result:fail")
